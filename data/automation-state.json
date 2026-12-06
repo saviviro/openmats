@@ -1,8 +1,8 @@
 {
   "version": 1,
   "routine": {
-    "lastSuccessfulAt": "2026-11-26T18:15:18+02:00",
-    "summary": "Reviewed maintained sources; added AOGG Sornainen 2026-11-28 cancellation; refreshed 81 events through 2027-01-21; validation and high-severity audit passed."
+    "lastSuccessfulAt": "2026-12-06T23:50:04+02:00",
+    "summary": "Reviewed all published routine sources; no schedule changes, refreshed 2026-12-06 through 2027-01-31 with 79 events."
   },
   "discovery": {
     "lastSuccessfulAt": "2026-11-18T20:14:04+02:00",
