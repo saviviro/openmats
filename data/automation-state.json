@@ -1,8 +1,8 @@
 {
   "version": 1,
   "routine": {
-    "lastSuccessfulAt": "2026-12-06T23:50:04+02:00",
-    "summary": "Reviewed all published routine sources; no schedule changes, refreshed 2026-12-06 through 2027-01-31 with 79 events."
+    "lastSuccessfulAt": "2026-12-15T12:29:09+02:00",
+    "summary": "Reviewed maintained routine sources; added GB Gym 2027 dated open mats; materialized 81 events through the 56-day rolling window and validated successfully."
   },
   "discovery": {
     "lastSuccessfulAt": "2026-11-18T20:14:04+02:00",

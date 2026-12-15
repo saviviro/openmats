@@ -56,7 +56,7 @@ describe("event materialization", () => {
     );
     gbGym.datedOpenMats.push({
       ...gbGym.datedOpenMats[0],
-      date: "2027-01-31",
+      date: "2027-06-27",
     });
 
     const withExtraDate = buildPublishedEvents(
@@ -66,7 +66,7 @@ describe("event materialization", () => {
     );
     expect(
       withExtraDate.some(
-        ({ id }) => id === "gb-gym-monthly-open-mat-2027-01-31",
+        ({ id }) => id === "gb-gym-monthly-open-mat-2027-06-27",
       ),
     ).toBe(true);
 
@@ -77,7 +77,7 @@ describe("event materialization", () => {
         seriesData,
         templatesData,
         registryWithExtraDate,
-      ).some(({ id }) => id === "gb-gym-monthly-open-mat-2027-01-31"),
+      ).some(({ id }) => id === "gb-gym-monthly-open-mat-2027-06-27"),
     ).toBe(false);
   });
 
@@ -130,6 +130,10 @@ describe("event materialization", () => {
       "gb-gym-monthly-open-mat-2026-09-27",
       "gb-gym-monthly-open-mat-2026-10-25",
       "gb-gym-monthly-open-mat-2026-12-27",
+      "gb-gym-monthly-open-mat-2027-01-31",
+      "gb-gym-monthly-open-mat-2027-02-28",
+      "gb-gym-monthly-open-mat-2027-04-25",
+      "gb-gym-monthly-open-mat-2027-05-30",
     ]);
   });
 
