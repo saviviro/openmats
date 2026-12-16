@@ -683,6 +683,22 @@ supported by the reviewed sources.
 
 ## Recording a review
 
+## Broad discovery: 16 December 2026
+
+The maintained four-city baseline was compared with current official venue
+sources and the Finnish BJJ Federation and ADCC Finland club lists. No new
+in-scope venue with a first-party public BJJ or submission-wrestling open mat
+was verified, and Kauniainen still has no verified active in-scope venue.
+
+The published schedules and dated events retained their existing times and
+restrictions. Dojo Helsinki still lists Saturday 12:00–13:00, MMA Vantaa still
+lists the visitor-accessible Sunday 12:00–14:00 session, and GB Gym's official
+calendar still lists the 27 December open mat. The old HIPKO summer PDF still
+returns 404, TK Sports remains unreadable because of a protocol error, PP
+Jiujitsu's domain does not resolve and Vantaan Kamppailukeskus has a certificate
+error. These source failures were retained for monitoring and were not treated
+as cancellations or new access limits.
+
 Update the registry's `discoveryReviewedAt` and `discoveryReviewNotes` after a
 broad review. Update a venue's `checkedAt` only when its official evidence was
 actually inspected. Use `datedOpenMats` for exact calendar entries, including
