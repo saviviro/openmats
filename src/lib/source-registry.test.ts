@@ -144,6 +144,42 @@ describe("source registry", () => {
         status: "scheduled",
         publishStatus: "ready_for_event_review",
       },
+      {
+        seriesId: "gb-gym-monthly-open-mat",
+        date: "2027-06-27",
+        status: "scheduled",
+        publishStatus: "ready_for_event_review",
+      },
+      {
+        seriesId: "gb-gym-monthly-open-mat",
+        date: "2027-08-29",
+        status: "scheduled",
+        publishStatus: "ready_for_event_review",
+      },
+      {
+        seriesId: "gb-gym-monthly-open-mat",
+        date: "2027-09-26",
+        status: "scheduled",
+        publishStatus: "ready_for_event_review",
+      },
+      {
+        seriesId: "gb-gym-monthly-open-mat",
+        date: "2027-10-31",
+        status: "scheduled",
+        publishStatus: "ready_for_event_review",
+      },
+      {
+        seriesId: "gb-gym-monthly-open-mat",
+        date: "2027-11-28",
+        status: "scheduled",
+        publishStatus: "ready_for_event_review",
+      },
+      {
+        seriesId: "gb-gym-monthly-open-mat",
+        date: "2027-12-26",
+        status: "scheduled",
+        publishStatus: "ready_for_event_review",
+      },
     ]);
   });
 

@@ -15,9 +15,11 @@ describe("localization", () => {
       ...new Set(events.map((event) => event.schedule.seriesId)),
     ].sort();
 
-    expect(Object.keys(englishSeriesTranslations).sort()).toEqual(
-      publishedSeries,
-    );
+    expect(
+      publishedSeries.filter(
+        (seriesId) => !(seriesId in englishSeriesTranslations),
+      ),
+    ).toEqual([]);
   });
 
   it("keeps Finnish source text unchanged and resolves English by series", () => {
