@@ -1,8 +1,8 @@
 {
   "version": 1,
   "routine": {
-    "lastSuccessfulAt": "2026-12-15T12:29:09+02:00",
-    "summary": "Reviewed maintained routine sources; added GB Gym 2027 dated open mats; materialized 81 events through the 56-day rolling window and validated successfully."
+    "lastSuccessfulAt": "2026-12-22T15:15:13+02:00",
+    "summary": "Reviewed maintained sources; added eight AOGG year-end cancellations and six GB Gym 2027 dates; materialized 76 events through rolling window 2027-02-16; validation and security audit passed."
   },
   "discovery": {
     "lastSuccessfulAt": "2026-12-16T22:13:11+02:00",
