@@ -344,6 +344,7 @@
     },
     {
       "id": "loop-pitajanmaki",
+      "weeklyReview": true,
       "organization": "Loop Martial Arts",
       "venueName": "Pitäjänmäki",
       "status": "active",
@@ -358,7 +359,14 @@
           "type": "official_schedule",
           "label": "Loop Martial Arts calendar",
           "url": "https://www.loopmartialarts.fi/kalenteri",
-          "format": "html",
+          "format": "dynamic",
+          "priority": 1
+        },
+        {
+          "type": "official_schedule",
+          "label": "Loop Jiu-Jitsu and Nogi schedule",
+          "url": "https://www.loopmartialarts.fi/jiujitsu-schedule",
+          "format": "dynamic",
           "priority": 1
         }
       ],
@@ -375,7 +383,23 @@
         }
       ],
       "checkedAt": "2026-12-22T14:34:16+02:00",
-      "monitoringNotes": "Publish the autumn slot only through 23 December 2026. Recheck the calendar weekly for dated exceptions and do not extend the bounded series without a later official schedule."
+      "monitoringNotes": "Review both rendered timetables every week, even with no published dates. Check holiday notices and the next season. Report unreadable schedules and missing coverage explicitly. Never roll the autumn schedule past 23 December 2026 without official evidence.",
+      "datedOpenMats": [
+        {
+          "seriesId": "loop-boxing-day-2026",
+          "date": "2026-12-26",
+          "startTime": "10:30",
+          "endTime": "12:00",
+          "disciplines": ["bjj", "nogi"],
+          "status": "scheduled",
+          "publishStatus": "needs_access_confirmation",
+          "notes": "The dated openmat.fi listing agrees with a community report. No organizer confirmation for Boxing Day. Keep separate from the autumn timetable.",
+          "secondaryEvidence": {
+            "url": "https://www.openmat.fi/en/event/7864ecaf-81bf-4241-844c-03dd292117d3",
+            "checkedAt": "2026-12-25T21:01:12+02:00"
+          }
+        }
+      ]
     },
     {
       "id": "dojo-helsinki-punavuori",

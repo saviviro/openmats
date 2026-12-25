@@ -18,6 +18,19 @@ web search every week.
 - **Before publishing a dated event:** check date-specific cancellations,
   holidays, competitions and access conditions again.
 
+## Weekly review beyond seasonal boundaries
+
+Include every venue marked `weeklyReview: true` in each due routine run,
+even when no recurring series, dated events or candidates remain. The
+publication gate checks the venue review timestamp independently of event dates.
+
+For Loop, inspect the rendered [full schedule](https://www.loopmartialarts.fi/kalenteri)
+and [Jiu-Jitsu and Nogi schedule](https://www.loopmartialarts.fi/jiujitsu-schedule).
+Check dated holiday notices and the next timetable across the 56-day window.
+Report the last covered date, next confirmed slot or missing coverage in the
+run summary. A heading alone is not a schedule. If access fails, report it,
+preserve confirmed dates and do not mark unseen information as checked.
+
 ## Scheduled Codex checks
 
 Five worktree-isolated Codex tasks provide several chances for a due check to
@@ -711,3 +724,10 @@ different timetable row or a source-read error.
 Run `pnpm events:refresh` and `pnpm validate` after every canonical input
 change. `src/data/events.json` is generated output and must not be edited
 directly.
+
+## Loop, 25 December 2026
+
+Keep the 26 December listing separate from the autumn series. Dated rows with
+`secondaryEvidence` retain the listing URL and its own check time and require
+both `needs_access_confirmation` and an uncertain template. Check the official
+calendar for a replacement schedule before adding recurring Saturdays.

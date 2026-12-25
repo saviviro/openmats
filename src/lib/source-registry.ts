@@ -57,6 +57,9 @@ export const datedOpenMatSchema = z
   .object({
     seriesId: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
     date: isoDateSchema,
+    secondaryEvidence: z
+      .object({ url: z.url(), checkedAt: z.iso.datetime({ offset: true }) })
+      .optional(),
     startTime: localTimeSchema,
     endTime: localTimeSchema,
     disciplines: z.array(z.enum(["bjj", "nogi", "submission_wrestling"])),
@@ -85,6 +88,7 @@ export const datedOpenMatSchema = z
 export const venueSourceRecordSchema = z
   .object({
     id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+    weeklyReview: z.boolean().optional(),
     organization: z.string().min(2),
     venueName: z.string().min(2),
     status: z.enum(["active", "planned"]),

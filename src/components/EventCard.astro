@@ -46,11 +46,17 @@ const eventText = getEventTranslation(
   },
 );
 const priceNote = keepEuroAmountTogether(eventText.priceNote);
+const unconfirmed =
+  data.schedule.secondarySourceUrl && data.status === "uncertain"
+    ? locale === "fi"
+      ? "Ei vahvistettu"
+      : "Unconfirmed"
+    : null;
 const statusLabel = {
   scheduled: null,
   cancelled: copy.cancelled,
   rescheduled: copy.rescheduled,
-  uncertain: null,
+  uncertain: unconfirmed,
 }[data.status];
 const compactPriceLabel = {
   free: copy.free,
@@ -100,7 +106,9 @@ const compactDate = formatCompactEventDate(data.startAt, locale);
           >{data.venue.name} · {data.venue.city}</span
         >
         <span class="event-card__summary-meta"
-          >{compactFormatLabel} · {compactPriceLabel}</span
+          >{unconfirmed && unconfirmed + " · "}{compactFormatLabel} · {
+            compactPriceLabel
+          }</span
         >
       </span>
       <span class="event-card__summary-chevron" aria-hidden="true">⌄</span>
@@ -220,7 +228,19 @@ const compactDate = formatCompactEventDate(data.startAt, locale);
             ]}
           >
             <dt>{copy.exceptions}</dt>
-            <dd>{eventText.exceptionNote}</dd>
+            <dd>
+              {eventText.exceptionNote}
+              {
+                data.schedule.secondarySourceUrl && (
+                  <a
+                    class="source-link"
+                    href={data.schedule.secondarySourceUrl}
+                  >
+                    {locale === "fi" ? "Katso listaus" : "View listing"}
+                  </a>
+                )
+              }
+            </dd>
           </div>
         </dl>
       </div>

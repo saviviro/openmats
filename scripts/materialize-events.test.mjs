@@ -12,6 +12,37 @@ import {
 } from "./materialize-events.mjs";
 
 describe("event materialization", () => {
+  it("shows the Loop holiday listing once without extending the autumn schedule", () => {
+    const registry = {
+      ...seriesData,
+      window: {
+        ...seriesData.window,
+        from: "2026-12-24",
+        through: "2027-01-15",
+      },
+    };
+    const rows = buildPublishedEvents(
+      registry,
+      templatesData,
+      sourceRegistryData,
+    ).filter(
+      (e) =>
+        e.schedule.seriesId === "loop-boxing-day-2026" ||
+        e.schedule.seriesId === "loop-saturday-open-mat",
+    );
+    expect(rows).toHaveLength(1);
+    expect(rows[0]).toMatchObject({
+      startAt: "2026-12-26T10:30:00+02:00",
+      endAt: "2026-12-26T12:00:00+02:00",
+      formats: ["gi", "no-gi"],
+      status: "uncertain",
+      schedule: {
+        exceptionStatus: "confirmation_required",
+        secondarySourceUrl: expect.stringContaining("www.openmat.fi/"),
+      },
+    });
+  });
+
   it("uses an eight-week rolling publication horizon", () => {
     expect(addIsoDays("2026-07-28", PUBLICATION_HORIZON_DAYS)).toBe(
       "2026-09-22",

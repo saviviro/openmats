@@ -4,7 +4,8 @@ minimumReleaseAgeExclude:
   # Narrow exception for the 2026-10-04 security fix; CI still audits all packages.
   - http-cache-semantics@4.3.0
 overrides:
-  # Security fixes within Astro's supported dependency ranges.
+  # Pin domutils for css-select until upstream adopts the patched major.
+  css-select@6.0.0>domutils: 4.1.2
   devalue: 5.9.3
   fast-uri: 3.1.7
   http-cache-semantics: 4.3.0
