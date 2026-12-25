@@ -29,11 +29,6 @@ jobs:
           node-version: 24
           cache: pnpm
 
-      - name: Resolve patched dependency lock for review
-        run: |
-          pnpm install --no-frozen-lockfile --lockfile-only --ignore-scripts
-          git diff -- pnpm-lock.yaml
-
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
