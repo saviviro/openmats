@@ -74,6 +74,46 @@
     "isExample": false
   },
   {
+    "id": "loop-boxing-day-2026-2026-12-26",
+    "title": "Open mat",
+    "formats": ["gi", "no-gi"],
+    "startAt": "2026-12-26T10:30:00+02:00",
+    "endAt": "2026-12-26T12:00:00+02:00",
+    "venue": {
+      "name": "Loop Martial Arts",
+      "streetAddress": "Takkatie 7",
+      "postalCode": "00370",
+      "city": "Helsinki"
+    },
+    "price": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Hinta ei tiedossa"
+    },
+    "access": {
+      "description": "Varmista vierailijoiden osallistuminen Loopilta.",
+      "registrationRequired": false
+    },
+    "status": "uncertain",
+    "sourceUrl": "https://www.loopmartialarts.fi/kalenteri",
+    "sourceLabel": "Loop Martial Artsin kalenteri",
+    "verifiedAt": "2026-12-25T21:01:12+02:00",
+    "schedule": {
+      "seriesId": "loop-boxing-day-2026",
+      "validFrom": "2026-12-26",
+      "validThrough": "2026-12-26",
+      "materializedThrough": "2026-12-26",
+      "exceptionStatus": "confirmation_required",
+      "exceptionCheckedAt": "2026-12-25T21:01:12+02:00",
+      "exceptionNote": "Tapaninpäivän vuoro on listattu openmat.fi:ssä. Varmista aika ja osallistuminen Loopilta ennen lähtöä.",
+      "supportingSourceUrls": [
+        "https://www.loopmartialarts.fi/jiujitsu-schedule"
+      ],
+      "secondarySourceUrl": "https://www.openmat.fi/en/event/7864ecaf-81bf-4241-844c-03dd292117d3"
+    },
+    "isExample": false
+  },
+  {
     "id": "takado-saturday-open-mat-2026-12-26",
     "title": "Open mat",
     "formats": null,

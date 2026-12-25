@@ -159,6 +159,17 @@ function materializeDatedEvents(sourceRegistry, templates, windowFrom) {
           return [];
         }
 
+        const evidence = entry.secondaryEvidence;
+        if (
+          evidence &&
+          (entry.publishStatus !== "needs_access_confirmation" ||
+            template.status !== "uncertain")
+        ) {
+          throw new Error(
+            "Secondary listings require confirmation and uncertain status",
+          );
+        }
+        const checkedAt = evidence?.checkedAt ?? venue.checkedAt;
         const formats = formatsFromDisciplines(entry.disciplines);
         if (JSON.stringify(formats) !== JSON.stringify(template.formats)) {
           throw new Error(
@@ -178,7 +189,7 @@ function materializeDatedEvents(sourceRegistry, templates, windowFrom) {
           status: template.status,
           sourceUrl: primarySource.url,
           sourceLabel: template.sourceLabel,
-          verifiedAt: venue.checkedAt,
+          verifiedAt: checkedAt,
           schedule: {
             seriesId,
             validFrom: dates.at(0),
@@ -188,9 +199,10 @@ function materializeDatedEvents(sourceRegistry, templates, windowFrom) {
               entry.publishStatus === "needs_access_confirmation"
                 ? "confirmation_required"
                 : "none_found",
-            exceptionCheckedAt: venue.checkedAt,
+            exceptionCheckedAt: checkedAt,
             exceptionNote: template.exceptionNote,
             supportingSourceUrls,
+            ...(evidence ? { secondarySourceUrl: evidence.url } : {}),
           },
           isExample: template.isExample,
         };

@@ -189,7 +189,7 @@
         "registrationRequired": false
       },
       "status": "scheduled",
-      "sourceLabel": "Loop Martial Artsin kesäkalenteri",
+      "sourceLabel": "Loop Martial Artsin syyskalenteri",
       "exceptionNote": "Ei tiedossa olevia poikkeuksia. Syyskausi päättyy 23.12.2026.",
       "isExample": false
     },
@@ -383,6 +383,30 @@
       "status": "scheduled",
       "sourceLabel": "GB Gymin kalenteri 2026",
       "exceptionNote": "Ei tiedossa olevia poikkeuksia.",
+      "isExample": false
+    },
+    {
+      "seriesId": "loop-boxing-day-2026",
+      "title": "Open mat",
+      "formats": ["gi", "no-gi"],
+      "venue": {
+        "name": "Loop Martial Arts",
+        "streetAddress": "Takkatie 7",
+        "postalCode": "00370",
+        "city": "Helsinki"
+      },
+      "price": {
+        "amount": null,
+        "currency": "EUR",
+        "note": "Hinta ei tiedossa"
+      },
+      "access": {
+        "description": "Varmista vierailijoiden osallistuminen Loopilta.",
+        "registrationRequired": false
+      },
+      "status": "uncertain",
+      "sourceLabel": "Loop Martial Artsin kalenteri",
+      "exceptionNote": "Tapaninpäivän vuoro on listattu openmat.fi:ssä. Varmista aika ja osallistuminen Loopilta ennen lähtöä.",
       "isExample": false
     }
   ]

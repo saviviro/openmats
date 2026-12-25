@@ -179,6 +179,13 @@ export const englishSeriesTranslations: Record<string, EventTranslation> = {
     exceptionNote:
       "The official web calendar confirms most reviewed Saturdays, but 5 September is absent without a separate cancellation notice. Confirm the date and attire with the organizer.",
   },
+  "loop-boxing-day-2026": {
+    title: "Open mat",
+    priceNote: "Price unknown",
+    accessDescription: "Check visitor access with Loop.",
+    exceptionNote:
+      "This Boxing Day session is listed on openmat.fi. Confirm the time and access with Loop before travelling.",
+  },
   "loop-saturday-open-mat": {
     title: "Open mat",
     priceNote: "Free of charge",

@@ -175,7 +175,10 @@ export function validatePublicationPackage(
   const relevantVenueIds = new Set([
     ...seriesRegistry.series.map(({ venueId }) => venueId),
     ...sourceRegistry.venues
-      .filter(({ datedOpenMats }) => (datedOpenMats ?? []).length > 0)
+      .filter(
+        ({ weeklyReview, datedOpenMats }) =>
+          weeklyReview || (datedOpenMats ?? []).length > 0,
+      )
       .map(({ id }) => id),
   ]);
   const sourceTimestamps = [
@@ -193,7 +196,7 @@ export function validatePublicationPackage(
       age > PUBLICATION_REVIEW_MAX_AGE_HOURS * 3_600_000
     ) {
       throw new Error(
-        "Every published recurring and dated source must have a fresh review before recording success",
+        "Every weekly, recurring and dated source must have a fresh review before recording success",
       );
     }
     if (

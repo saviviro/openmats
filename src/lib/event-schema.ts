@@ -42,6 +42,7 @@ export const eventSchema = z
       exceptionStatus: z.enum(["none_found", "confirmation_required"]),
       exceptionCheckedAt: z.iso.datetime({ offset: true }),
       exceptionNote: z.string().min(10),
+      secondarySourceUrl: z.url().optional(),
       supportingSourceUrls: z.array(z.url()),
     }),
     isExample: z.boolean(),

@@ -181,6 +181,35 @@ describe("scheduled automation gate", () => {
     ).toEqual(publicationPackage);
   });
 
+  it("requires a fresh Loop review even without recurring or dated events", () => {
+    const pkg = structuredClone(publicationPackage);
+    const loop = pkg.sourceRegistry.venues.find(
+      (v) => v.id === "loop-pitajanmaki",
+    );
+    expect(loop.weeklyReview).toBe(true);
+    const removed = new Set([
+      ...pkg.seriesRegistry.series
+        .filter((s) => s.venueId === loop.id)
+        .map((s) => s.id),
+      ...(loop.datedOpenMats ?? []).map((d) => d.seriesId),
+    ]);
+    pkg.seriesRegistry.series = pkg.seriesRegistry.series.filter(
+      (s) => s.venueId !== loop.id,
+    );
+    pkg.templates.templates = pkg.templates.templates.filter(
+      (t) => !removed.has(t.seriesId),
+    );
+    pkg.events = pkg.events.filter((e) => !removed.has(e.schedule.seriesId));
+    loop.datedOpenMats = [];
+    loop.candidateOpenMats = [];
+    loop.checkedAt = "2020-01-01T00:00:00Z";
+    expect(() =>
+      validatePublicationPackage(pkg, publicationReviewTime),
+    ).toThrow(/fresh review/);
+    loop.checkedAt = reviewedAt;
+    expect(validatePublicationPackage(pkg, publicationReviewTime)).toEqual(pkg);
+  });
+
   it("rejects a success record when published events are not synchronized", () => {
     expect(() =>
       validatePublicationPackage(
