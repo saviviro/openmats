@@ -183,6 +183,7 @@ export function validatePublicationPackage(
   ]);
   const sourceTimestamps = [
     sourceRegistry.checkedAt,
+    ...events.map(({ verifiedAt }) => verifiedAt),
     ...sourceRegistry.venues
       .filter(({ id }) => relevantVenueIds.has(id))
       .map(({ checkedAt }) => checkedAt),

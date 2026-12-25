@@ -33,6 +33,9 @@ const reviewedSourceRegistry = structuredClone(sourceRegistry);
 reviewedSourceRegistry.checkedAt = reviewedAt;
 for (const venue of reviewedSourceRegistry.venues) {
   venue.checkedAt = reviewedAt;
+  for (const entry of venue.datedOpenMats ?? []) {
+    if (entry.secondaryEvidence) entry.secondaryEvidence.checkedAt = reviewedAt;
+  }
 }
 const publicationPackage = {
   seriesRegistry: reviewedSeriesRegistry,
@@ -180,6 +183,26 @@ describe("scheduled automation gate", () => {
       validatePublicationPackage(publicationPackage, publicationReviewTime),
     ).toEqual(publicationPackage);
   });
+
+  it.each([
+    [-37 * 3600000, /fresh review/],
+    [1000, /fresh review/],
+    [-2000, /current automation run/],
+  ])(
+    "rejects an invalid event review offset of %i ms even with fresh venue timestamps",
+    (offset, error) => {
+      const pkg = structuredClone(publicationPackage);
+      const now = publicationReviewTime.getTime();
+      pkg.events[0].verifiedAt = new Date(now + offset).toISOString();
+      expect(() =>
+        validatePublicationPackage(
+          pkg,
+          publicationReviewTime,
+          new Date(now - 1000).toISOString(),
+        ),
+      ).toThrow(error);
+    },
+  );
 
   it("requires a fresh Loop review even without recurring or dated events", () => {
     const pkg = structuredClone(publicationPackage);
