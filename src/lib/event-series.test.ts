@@ -17,13 +17,13 @@ const expectedSeriesDisplayData = {
     venueName: "Art of Ground Games Sörnäinen",
     formats: ["no-gi"],
     priceAmount: 0,
-    status: "scheduled",
+    status: "uncertain",
   },
   "aogg-erottaja-sunday-nogi-open-mat": {
     venueName: "Art of Ground Games Erottaja",
     formats: ["no-gi"],
     priceAmount: 0,
-    status: "scheduled",
+    status: "uncertain",
   },
   "buli-urhea-sunday-open-mat": {
     venueName: "Buli Jiu-Jitsu Urhea",
@@ -149,13 +149,14 @@ describe("event series materialization", () => {
     expect(series?.validThrough).toBeNull();
   });
 
-  it("keeps Loop bounded to the reviewed autumn timetable", () => {
+  it("keeps Loop bounded to the reviewed winter timetable", () => {
     const series = registry.series.find(
       ({ id }) => id === "loop-saturday-open-mat",
     );
 
     expect(series?.publicationStatus).toBe("publish");
-    expect(series?.validThrough).toBe("2026-12-23");
+    expect(series?.validFrom).toBe("2027-01-02");
+    expect(series?.validThrough).toBe("2027-02-20");
   });
 
   it("keeps the confirmed Dojo and Kilo Saturday slots distinct", () => {
@@ -228,11 +229,11 @@ describe("event series materialization", () => {
       ({ id }) => id === "aogg-sornainen-colored-belts-nogi-open-mat",
     );
 
-    expect(erottaja?.publicationStatus).toBe("publish");
-    expect(sornainen?.publicationStatus).toBe("publish");
+    expect(erottaja?.publicationStatus).toBe("publish_with_confirmation");
+    expect(sornainen?.publicationStatus).toBe("publish_with_confirmation");
   });
 
-  it("materializes Buli with confirmation while its calendars disagree", () => {
+  it("materializes Buli with confirmation for visiting practitioners", () => {
     const series = registry.series.find(
       ({ id }) => id === "buli-urhea-sunday-open-mat",
     );

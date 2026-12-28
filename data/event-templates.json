@@ -20,9 +20,9 @@
         "description": "Avoin muiden seurojen värivöille. Vain no-gi; varaa paikka etukäteen.",
         "registrationRequired": true
       },
-      "status": "scheduled",
+      "status": "uncertain",
       "sourceLabel": "AOGG Sörnäisten open mat -varauskalenteri",
-      "exceptionNote": "Virallinen kalenteri ei ilmoita peruttuja päiviä. Vuoro on tarkoitettu värivöille.",
+      "exceptionNote": "Vuoro ei näkynyt salin viikkokalenterissa. Varmista ajankohta ja vierailuoikeus AOGG:ltä ennen lähtöä.",
       "isExample": false
     },
     {
@@ -44,9 +44,9 @@
         "description": "Avoin muiden seurojen harrastajille. Vain no-gi; varaa paikka etukäteen.",
         "registrationRequired": true
       },
-      "status": "scheduled",
+      "status": "uncertain",
       "sourceLabel": "AOGG Erottajan open mat -varauskalenteri",
-      "exceptionNote": "Virallinen kalenteri ei ilmoita peruttuja päiviä.",
+      "exceptionNote": "Vuoro ei näkynyt salin viikkokalenterissa. Varmista ajankohta ja vierailuoikeus AOGG:ltä ennen lähtöä.",
       "isExample": false
     },
     {
@@ -189,8 +189,8 @@
         "registrationRequired": false
       },
       "status": "scheduled",
-      "sourceLabel": "Loop Martial Artsin syyskalenteri",
-      "exceptionNote": "Ei tiedossa olevia poikkeuksia. Syyskausi päättyy 23.12.2026.",
+      "sourceLabel": "Loop Martial Artsin harjoituskalenteri",
+      "exceptionNote": "Lauantaivuorot on tarkistettu 20.2.2027 asti.",
       "isExample": false
     },
     {
@@ -238,7 +238,7 @@
       },
       "status": "uncertain",
       "sourceLabel": "Kilo Jiu-Jitsun harjoituskalenteri",
-      "exceptionNote": "Virallinen verkkokalenteri vahvistaa lauantait 3.10.–21.11. klo 11–12.30. Varmista varustus ja osallistumisen yksityiskohdat järjestäjältä.",
+      "exceptionNote": "Varmista varustus ja vierailuhinta järjestäjältä.",
       "isExample": false
     },
     {
@@ -310,7 +310,7 @@
       },
       "status": "uncertain",
       "sourceLabel": "Bulin open mat -jäsenyys",
-      "exceptionNote": "Päiväkalenteri vahvistaa open matin 15.11. klo 12–13.30. Vuorot 22.11., 29.11., 6.12. ja 13.12. on merkitty suljetuiksi. Sovi vierailusta etukäteen seuran kanssa.",
+      "exceptionNote": "Sovi vierailusta etukäteen Bulin kanssa. Sunnuntaivuorot on tarkistettu 21.2.2027 asti.",
       "isExample": false
     },
     {
@@ -407,6 +407,54 @@
       "status": "uncertain",
       "sourceLabel": "Loop Martial Artsin kalenteri",
       "exceptionNote": "Tapaninpäivän vuoro on listattu openmat.fi:ssä. Varmista aika ja osallistuminen Loopilta ennen lähtöä.",
+      "isExample": false
+    },
+    {
+      "seriesId": "loop-holiday-2026-27",
+      "title": "Open mat",
+      "formats": ["gi", "no-gi"],
+      "venue": {
+        "name": "Loop Martial Arts",
+        "streetAddress": "Takkatie 7",
+        "postalCode": "00370",
+        "city": "Helsinki"
+      },
+      "price": {
+        "amount": null,
+        "currency": "EUR",
+        "note": "Hinta ei tiedossa"
+      },
+      "access": {
+        "description": "Varmista vierailijoiden osallistuminen Loopilta.",
+        "registrationRequired": false
+      },
+      "status": "uncertain",
+      "sourceLabel": "Loop Martial Artsin kalenteri",
+      "exceptionNote": "Poikkeusvuoro. Varmista vierailuhinta ja osallistumisehdot Loopilta.",
+      "isExample": false
+    },
+    {
+      "seriesId": "kilo-masters-feb-2027",
+      "title": "Masters open mat",
+      "formats": null,
+      "venue": {
+        "name": "Kilo Jiu-Jitsu",
+        "streetAddress": "Kutojantie 5, 2. krs",
+        "postalCode": "02630",
+        "city": "Espoo"
+      },
+      "price": {
+        "amount": null,
+        "currency": "EUR",
+        "note": "Open matin vierailuhintaa ei ilmoitettu lähteessä"
+      },
+      "access": {
+        "description": "Varmista ikäraja ja vierailijoiden osallistumisoikeus Kilo Jiu-Jitsulta.",
+        "registrationRequired": false
+      },
+      "status": "uncertain",
+      "sourceLabel": "Kilo Jiu-Jitsun harjoituskalenteri",
+      "exceptionNote": "Varmista varustus ja vierailuhinta järjestäjältä.",
       "isExample": false
     }
   ]

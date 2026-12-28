@@ -89,7 +89,7 @@
           "notes": "The Gymdesk session is titled OPEN MAT (NOGI), recurs Sundays and is not labelled members-only. Visitors must reserve a spot. Its booking settings show a zero-euro cost and allow free booking for non-members. The dated booking data lists 27 December 2026 and 3, 10 and 17 January 2027 as cancelled."
         }
       ],
-      "checkedAt": "2026-12-22T14:34:16+02:00",
+      "checkedAt": "2026-12-28T10:16:09Z",
       "monitoringNotes": "Publish only the Sunday No-gi session. The summer weekday open mats are explicitly labelled for members and remain excluded."
     },
     {
@@ -145,7 +145,7 @@
           "notes": "The Gymdesk session is titled OPEN MAT FOR COLORED BELTS (NOGI), recurs Saturdays and is not labelled members-only. Visitors must reserve a spot. Its booking settings show a zero-euro cost and allow free booking for non-members. The dated booking data lists 26 December 2026 and 2, 9 and 16 January 2027 as cancelled."
         }
       ],
-      "checkedAt": "2026-12-22T14:34:16+02:00",
+      "checkedAt": "2026-12-28T10:16:09Z",
       "monitoringNotes": "Retain the coloured-belt restriction in every published occurrence. The separately listed members-only open mat remains excluded."
     },
     {
@@ -353,7 +353,7 @@
       "disciplines": ["bjj", "nogi"],
       "openMatAccess": "public_confirmed",
       "collectionReadiness": "ready",
-      "evidenceSummary": "The official autumn 2026 calendar lists a Saturday 10:30–12:00 BJJ open mat from 3 August through 23 December, and the official English calendar identifies the recurring slot as BJJ/No-Gi. The project owner confirmed on 16 July 2026 that it is free, open to outside-club practitioners and allows Gi or No-gi.",
+      "evidenceSummary": "The official calendar lists BJJ / Nogi open mat every Saturday from 2 January through 20 February 2027, 10:30–12:00. Free visitor access for regular Saturdays was confirmed by the owner on 16 July 2026.",
       "sources": [
         {
           "type": "official_schedule",
@@ -377,12 +377,12 @@
           "endTime": "12:00",
           "disciplines": ["bjj", "nogi"],
           "publishStatus": "ready_for_event_review",
-          "validFrom": "2026-06-01",
-          "validThrough": "2026-12-23",
-          "notes": "The official autumn calendar provides the current seasonal time through 23 December 2026. The project owner confirmed free outside-club access and Gi/No-gi eligibility on 16 July 2026."
+          "validFrom": "2027-01-02",
+          "validThrough": "2027-02-20",
+          "notes": "The official calendar lists BJJ / Nogi open mat every Saturday from 2 January through 20 February 2027, 10:30–12:00. Free visitor access for regular Saturdays was confirmed by the owner on 16 July 2026."
         }
       ],
-      "checkedAt": "2026-12-22T14:34:16+02:00",
+      "checkedAt": "2026-12-28T10:12:51Z",
       "monitoringNotes": "Review both rendered timetables every week, even with no published dates. Check holiday notices and the next season. Report unreadable schedules and missing coverage explicitly. Never roll the autumn schedule past 23 December 2026 without official evidence.",
       "datedOpenMats": [
         {
@@ -398,6 +398,26 @@
             "url": "https://www.openmat.fi/en/event/7864ecaf-81bf-4241-844c-03dd292117d3",
             "checkedAt": "2026-12-25T21:01:12+02:00"
           }
+        },
+        {
+          "seriesId": "loop-holiday-2026-27",
+          "date": "2026-12-31",
+          "startTime": "10:30",
+          "endTime": "12:00",
+          "disciplines": ["bjj", "nogi"],
+          "status": "scheduled",
+          "publishStatus": "needs_access_confirmation",
+          "notes": "Special BJJ / Nogi open mat on the official Loop timetable. Holiday visitor terms are unspecified."
+        },
+        {
+          "seriesId": "loop-holiday-2026-27",
+          "date": "2027-01-06",
+          "startTime": "10:30",
+          "endTime": "12:00",
+          "disciplines": ["bjj", "nogi"],
+          "status": "scheduled",
+          "publishStatus": "needs_access_confirmation",
+          "notes": "Special BJJ / Nogi open mat on the official Loop timetable. Holiday visitor terms are unspecified."
         }
       ]
     },
@@ -447,7 +467,7 @@
           "notes": "The official timetable provides the recurring time. The project owner confirmed outside-club access and No-gi attire on 16 July 2026. On 4 October 2026, the organizer confirmed by private correspondence that the Saturday open mat starts at 12:00, is free and welcomes all clubs and experience levels. This confirmation does not establish an end time; 13:00 remains based on the official timetable."
         }
       ],
-      "checkedAt": "2026-12-22T14:34:16+02:00",
+      "checkedAt": "2026-12-28T10:12:51Z",
       "monitoringNotes": "Check both official timetables for the weekly slot and the official Instagram account for holiday changes and additional dated open mats. Add extra sessions as dated events rather than changing the weekly series."
     },
     {
@@ -484,7 +504,7 @@
       "disciplines": ["bjj", "nogi"],
       "openMatAccess": "public_with_conditions",
       "collectionReadiness": "manual_review",
-      "evidenceSummary": "The official membership flow identifies a weekly Sunday 12:00–13:30 Gi and No-gi open mat at Urhea. The 25-euro annual open-mat membership and advance-contact visitor rule are current. The dated calendar lists 15 November normally, then marks 22 and 29 November and 6 and 13 December closed. Each closure is excluded only for its exact date.",
+      "evidenceSummary": "The Urhea calendar lists Sunday BJJ & Nogi open mats from 10 January through 21 February 2027, 12:00–13:30. Annual membership costs EUR 25. Contact Buli before visiting.",
       "sources": [
         {
           "type": "official_home",
@@ -529,12 +549,12 @@
           "endTime": "13:30",
           "disciplines": ["bjj", "nogi"],
           "publishStatus": "needs_access_confirmation",
-          "validFrom": null,
-          "validThrough": "2026-12-13",
-          "notes": "The membership source retains the weekly Urhea session through 13 December 2026. The dated calendar lists 15 November normally, then marks 22 and 29 November and 6 and 13 December closed. Publish the remaining occurrence with a visible confirmation warning because visitors must contact the club in advance."
+          "validFrom": "2027-01-10",
+          "validThrough": "2027-02-21",
+          "notes": "The Urhea calendar lists Sunday BJJ & Nogi open mats from 10 January through 21 February 2027, 12:00–13:30. Annual membership costs EUR 25. Contact Buli before visiting."
         }
       ],
-      "checkedAt": "2026-12-22T14:34:16+02:00",
+      "checkedAt": "2026-12-28T10:16:09Z",
       "monitoringNotes": "Check the dated calendar weekly. In addition to the historical 9 and 16 August closures, 22 and 29 November and 6 and 13 December are explicitly marked closed. Keep the remaining event uncertain because the visitor rule still requires advance contact."
     },
     {
@@ -569,7 +589,7 @@
           "notes": "The session is omitted when another event uses the space; check exceptions before creating each dated event."
         }
       ],
-      "checkedAt": "2026-12-22T14:34:16+02:00",
+      "checkedAt": "2026-12-28T10:12:51Z",
       "monitoringNotes": "Check club events for a Kaapelitehdas venue conflict before excluding a Saturday. The 19 December 2026 Christmas training and evening event is listed only as being in Helsinki, so the open mat stays published with a confirmation warning unless an official source identifies Kaapelitehdas as the venue."
     },
     {
@@ -812,7 +832,7 @@
           "notes": "Exact date and time are listed in the official 2027 calendar. The project owner's 14 July 2026 confirmation of free access for all practitioners and gi/no-gi is retained."
         }
       ],
-      "checkedAt": "2026-12-22T14:34:16+02:00",
+      "checkedAt": "2026-12-28T10:12:51Z",
       "monitoringNotes": "Publish only exact calendar dates. The official calendar's listed 2026 and 2027 open mats use their exact dates and times plus the project owner's 14 July 2026 confirmation of free access for all practitioners and gi/no-gi. The 29 November 2026 event is explicitly cancelled and must remain unpublished. Summer recurring candidates expire after 3 August."
     },
     {
@@ -1188,7 +1208,7 @@
       "disciplines": ["bjj", "nogi", "submission_wrestling"],
       "openMatAccess": "public_confirmed",
       "collectionReadiness": "ready",
-      "evidenceSummary": "The official site's live embedded calendar lists Saturday 11:00–12:30 open mats from 12 September through the reviewed rolling window. On 5 September it instead lists a same-venue seminar from 11:00 to 15:00, which is recorded as a date-specific exclusion. The project owner previously confirmed public access; attire and an open-mat-specific price remain unstated.",
+      "evidenceSummary": "The official embedded calendar lists open mat every Saturday from 2 January through 20 February 2027, 11:00–12:30. Visitor access was confirmed by the owner on 16 July 2026. Attire and price are not stated.",
       "sources": [
         {
           "type": "official_home",
@@ -1233,13 +1253,25 @@
           "endTime": "12:30",
           "disciplines": [],
           "publishStatus": "ready_for_event_review",
-          "validFrom": null,
-          "validThrough": "2026-12-19",
-          "notes": "The live official calendar confirms the Saturday 11:00–12:30 slot through 19 December, and the project owner confirmed public access on 16 July 2026. The following week has no open mat listed, so the recurring candidate is bounded to the last source-backed date. The overlapping 5 September same-venue seminar is recorded as a date-specific exclusion. Attire is not stated."
+          "validFrom": "2027-01-02",
+          "validThrough": "2027-02-20",
+          "notes": "The official embedded calendar lists open mat every Saturday from 2 January through 20 February 2027, 11:00–12:30. Visitor access was confirmed by the owner on 16 July 2026. Attire and price are not stated."
         }
       ],
-      "checkedAt": "2026-12-22T14:34:16+02:00",
-      "monitoringNotes": "Use the live embedded calendar as the primary weekly source. Keep events marked for confirmation because attire and an open-mat-specific price remain unknown. The 5 September same-venue seminar is recorded as a date-specific exclusion."
+      "checkedAt": "2026-12-28T10:12:51Z",
+      "monitoringNotes": "Use the live embedded calendar as the primary weekly source. Keep events marked for confirmation because attire and an open-mat-specific price remain unknown. The 5 September same-venue seminar is recorded as a date-specific exclusion.",
+      "datedOpenMats": [
+        {
+          "seriesId": "kilo-masters-feb-2027",
+          "date": "2027-02-13",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "disciplines": [],
+          "status": "scheduled",
+          "publishStatus": "needs_access_confirmation",
+          "notes": "Separate Masters Open Mat in the official Asio calendar after the regular session. Check eligibility with Kilo."
+        }
+      ]
     },
     {
       "id": "takado-haukilahti",
@@ -1290,7 +1322,7 @@
           "notes": "The new official single-page schedule lists the Saturday open mat. Previously confirmed public access is retained because the retired schedule URL's 404 is not evidence of a restriction. Attire and price are not stated."
         }
       ],
-      "checkedAt": "2026-12-22T14:34:16+02:00",
+      "checkedAt": "2026-12-28T10:12:51Z",
       "monitoringNotes": "Monitor the new single-page official schedule for dated exceptions, attire, access wording and an open-mat-specific price. The former /harjoitusajat/ URL now returns 404."
     },
     {
@@ -1394,7 +1426,7 @@
           "notes": "The current official timetable lists a weekly Sunday 12:00–14:00 open mat on the small tatami and welcomes outside-club visitors. Arrive before 12:00 for door access. Gi/No-gi attire and the open-mat price are not stated."
         }
       ],
-      "checkedAt": "2026-12-22T14:34:16+02:00",
+      "checkedAt": "2026-12-28T10:12:51Z",
       "monitoringNotes": "Check the club timetable and the linked Vantaa exception-hours page before extending the rolling publication window."
     },
     {

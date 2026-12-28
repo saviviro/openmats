@@ -30,7 +30,11 @@ describe("event materialization", () => {
         e.schedule.seriesId === "loop-boxing-day-2026" ||
         e.schedule.seriesId === "loop-saturday-open-mat",
     );
-    expect(rows).toHaveLength(1);
+    expect(rows.map((e) => e.startAt.slice(0, 10))).toEqual([
+      "2026-12-26",
+      "2027-01-02",
+      "2027-01-09",
+    ]);
     expect(rows[0]).toMatchObject({
       startAt: "2026-12-26T10:30:00+02:00",
       endAt: "2026-12-26T12:00:00+02:00",
