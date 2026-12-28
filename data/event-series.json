@@ -2,15 +2,15 @@
   "version": 1,
   "checkedAt": "2026-12-22T14:34:16+02:00",
   "window": {
-    "from": "2026-12-22",
-    "through": "2027-02-16",
+    "from": "2026-12-28",
+    "through": "2027-02-22",
     "timezone": "Europe/Helsinki"
   },
   "series": [
     {
       "id": "aogg-sornainen-colored-belts-nogi-open-mat",
       "venueId": "aogg-sornainen",
-      "publicationStatus": "publish",
+      "publicationStatus": "publish_with_confirmation",
       "weekday": 6,
       "startTime": "12:00",
       "endTime": "14:00",
@@ -69,15 +69,15 @@
         "https://www.artofgroundgames.com/visitors"
       ],
       "exceptionCheck": {
-        "result": "none_found",
-        "checkedAt": "2026-12-22T14:34:16+02:00",
-        "notes": "The official Gymdesk session recurs Saturdays at 12:00 and is specifically restricted to coloured belts and No-gi. Its booking data marks 26 December 2026 and 2, 9 and 16 January 2027 cancelled in the reviewed window. It is not labelled members-only."
+        "result": "confirmation_required",
+        "checkedAt": "2026-12-28T10:16:09Z",
+        "notes": "The previously listed public weekend slot was not visible in the rendered calendar through 21 February. Preserve earlier cancellations and require confirmation for remaining dates. Separate members-only sessions do not establish cancellation."
       }
     },
     {
       "id": "aogg-erottaja-sunday-nogi-open-mat",
       "venueId": "aogg-erottaja",
-      "publicationStatus": "publish",
+      "publicationStatus": "publish_with_confirmation",
       "weekday": 7,
       "startTime": "12:00",
       "endTime": "14:00",
@@ -117,9 +117,9 @@
         "https://www.artofgroundgames.com/visitors"
       ],
       "exceptionCheck": {
-        "result": "none_found",
-        "checkedAt": "2026-12-22T14:34:16+02:00",
-        "notes": "The official Gymdesk session recurs Sundays at 12:00 and is titled OPEN MAT (NOGI) without a member-only restriction. Its booking data marks 27 December 2026 and 3, 10 and 17 January 2027 cancelled in the reviewed window."
+        "result": "confirmation_required",
+        "checkedAt": "2026-12-28T10:16:09Z",
+        "notes": "The previously listed public weekend slot was not visible in the rendered calendar through 21 February. Preserve earlier cancellations and require confirmation for remaining dates. Separate members-only sessions do not establish cancellation."
       }
     },
     {
@@ -136,7 +136,7 @@
       "supportingSourceUrls": ["https://ju-jutsuklubi.fi/tapahtumat/"],
       "exceptionCheck": {
         "result": "confirmation_required",
-        "checkedAt": "2026-12-22T14:34:16+02:00",
+        "checkedAt": "2026-12-28T10:12:51Z",
         "notes": "The official BJJ timetable still lists Saturday 13:00–15:00 for visitors in Gi or No-gi. The upcoming event page lists the 21–22 November championships in Lempäälä and the 28 November competition in Lohja, which do not establish a Kaapelitehdas conflict. It also lists Christmas training and an evening event in Helsinki on 19 December without identifying the venue, so that exact open mat remains published with a confirmation warning rather than being excluded."
       }
     },
@@ -225,15 +225,17 @@
       "weekday": 6,
       "startTime": "10:30",
       "endTime": "12:00",
-      "validFrom": "2026-06-01",
-      "validThrough": "2026-12-23",
+      "validFrom": "2027-01-02",
+      "validThrough": "2027-02-20",
       "excludedDates": [],
       "primarySourceUrl": "https://www.loopmartialarts.fi/kalenteri",
-      "supportingSourceUrls": ["https://www.loopmartialarts.fi/en/kalenteri"],
+      "supportingSourceUrls": [
+        "https://www.loopmartialarts.fi/jiujitsu-schedule"
+      ],
       "exceptionCheck": {
         "result": "none_found",
-        "checkedAt": "2026-12-22T14:34:16+02:00",
-        "notes": "The official autumn calendar lists the Saturday 10:30–12:00 BJJ open mat from 3 August through 23 December 2026 and no dated cancellation. The project owner confirmed free outside-club access and Gi/No-gi eligibility on 16 July 2026."
+        "checkedAt": "2026-12-28T10:12:51Z",
+        "notes": "The official calendar lists BJJ / Nogi open mat every Saturday from 2 January through 20 February 2027, 10:30–12:00. Free visitor access for regular Saturdays was confirmed by the owner on 16 July 2026."
       }
     },
     {
@@ -253,7 +255,7 @@
       ],
       "exceptionCheck": {
         "result": "none_found",
-        "checkedAt": "2026-12-22T14:34:16+02:00",
+        "checkedAt": "2026-12-28T10:12:51Z",
         "notes": "Both official timetables retain Saturday 12:00–13:00. The previously noted 26 September seminar is outside the current publication window, and no current dated exception was found."
       }
     },
@@ -264,8 +266,8 @@
       "weekday": 6,
       "startTime": "11:00",
       "endTime": "12:30",
-      "validFrom": null,
-      "validThrough": "2026-12-19",
+      "validFrom": "2027-01-02",
+      "validThrough": "2027-02-20",
       "excludedDates": ["2026-09-05"],
       "excludedDateEvidence": [
         {
@@ -284,8 +286,8 @@
       ],
       "exceptionCheck": {
         "result": "confirmation_required",
-        "checkedAt": "2026-12-22T14:34:16+02:00",
-        "notes": "The live official embedded calendar lists every Saturday 11:00–12:30 open mat through 19 December. The following week has no open mat listed, so the recurring series is bounded to the last source-backed date instead of being extended by assumption. The historical 5 September seminar exclusion is retained. Attire and an open-mat-specific price remain unstated."
+        "checkedAt": "2026-12-28T10:12:51Z",
+        "notes": "The official embedded calendar lists open mat every Saturday from 2 January through 20 February 2027, 11:00–12:30. Visitor access was confirmed by the owner on 16 July 2026. Attire and price are not stated."
       }
     },
     {
@@ -302,7 +304,7 @@
       "supportingSourceUrls": ["https://takado.fi/"],
       "exceptionCheck": {
         "result": "none_found",
-        "checkedAt": "2026-12-22T14:34:16+02:00",
+        "checkedAt": "2026-12-28T10:12:51Z",
         "notes": "Takado's new official single-page timetable confirms the Tuesday 16:30–18:00 open mat. The former official timetable URL now returns 404, but that source change is not evidence that the previously confirmed public access has ended. No dated cancellation is published."
       }
     },
@@ -320,7 +322,7 @@
       "supportingSourceUrls": ["https://takado.fi/"],
       "exceptionCheck": {
         "result": "none_found",
-        "checkedAt": "2026-12-22T14:34:16+02:00",
+        "checkedAt": "2026-12-28T10:12:51Z",
         "notes": "Takado's new official single-page timetable confirms the Saturday 11:00–13:00 open mat. The former official timetable URL now returns 404, but that source change is not evidence that the previously confirmed public access has ended. No dated cancellation is published."
       }
     },
@@ -331,8 +333,8 @@
       "weekday": 7,
       "startTime": "12:00",
       "endTime": "13:30",
-      "validFrom": null,
-      "validThrough": "2026-12-13",
+      "validFrom": "2027-01-10",
+      "validThrough": "2027-02-21",
       "excludedDates": [
         "2026-08-09",
         "2026-08-16",
@@ -387,8 +389,8 @@
       ],
       "exceptionCheck": {
         "result": "confirmation_required",
-        "checkedAt": "2026-12-22T14:34:16+02:00",
-        "notes": "The official dated calendar lists the Sunday 12:00–13:30 Urhea open mat on 15 November, then marks the 22 and 29 November and 6 and 13 December sessions closed. Each closure is excluded only for its exact date. The annual open-mat membership is 25 euros and visitors should contact the club before attending."
+        "checkedAt": "2026-12-28T10:16:09Z",
+        "notes": "The Urhea calendar lists Sunday BJJ & Nogi open mats from 10 January through 21 February 2027, 12:00–13:30. Annual membership costs EUR 25. Contact Buli before visiting."
       }
     },
     {
@@ -415,7 +417,7 @@
       ],
       "exceptionCheck": {
         "result": "none_found",
-        "checkedAt": "2026-12-22T14:34:16+02:00",
+        "checkedAt": "2026-12-28T10:12:51Z",
         "notes": "The current official timetable lists a weekly Sunday 12:00–14:00 open mat on the small tatami and explicitly welcomes visitors from outside the club. Vantaa's official exception calendar marks Rajatorppa rock shelter closed on Sunday 6 December 2026, so that exact occurrence is excluded."
       }
     }

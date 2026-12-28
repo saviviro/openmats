@@ -134,7 +134,8 @@ export const englishSeriesTranslations: Record<string, EventTranslation> = {
     priceNote: "Free of charge",
     accessDescription:
       "Open to practitioners from other clubs. No-gi only; reserve a spot in advance.",
-    exceptionNote: "The official calendar does not list cancelled dates.",
+    exceptionNote:
+      "This session was absent from the weekly calendar. Confirm the time and visitor access with AOGG before travelling.",
   },
   "aogg-sornainen-colored-belts-nogi-open-mat": {
     title: "Open mat",
@@ -142,7 +143,14 @@ export const englishSeriesTranslations: Record<string, EventTranslation> = {
     accessDescription:
       "Open to coloured belts from other clubs. No-gi only; reserve a spot in advance.",
     exceptionNote:
-      "The 15 August 2026 session is cancelled. The session is for coloured belts.",
+      "This coloured belt session was absent from the weekly calendar. Confirm with AOGG before travelling.",
+  },
+  "buli-urhea-sunday-open-mat": {
+    title: "Open mat",
+    priceNote: "Open mat membership €25 per calendar year",
+    accessDescription:
+      "Contact Buli in advance before visiting or trying an open mat. Gi or no-gi.",
+    exceptionNote: "Sunday sessions checked through 21 February 2027.",
   },
   "dojo-helsinki-saturday-nogi-open-mat": {
     title: "Open mat",
@@ -176,8 +184,21 @@ export const englishSeriesTranslations: Record<string, EventTranslation> = {
     title: "Open mat",
     priceNote: "The source does not state an open-mat visitor price",
     accessDescription: "Open to practitioners from other clubs.",
+    exceptionNote: "Confirm attire and the visitor fee with the organizer.",
+  },
+  "loop-holiday-2026-27": {
+    title: "Open mat",
+    priceNote: "Price unknown",
+    accessDescription: "Check visitor access with Loop.",
     exceptionNote:
-      "The official web calendar confirms most reviewed Saturdays, but 5 September is absent without a separate cancellation notice. Confirm the date and attire with the organizer.",
+      "Special session. Confirm visitor fees and attendance requirements with Loop.",
+  },
+  "kilo-masters-feb-2027": {
+    title: "Masters open mat",
+    priceNote: "Visitor fee unknown",
+    accessDescription:
+      "Check age limits and visitor eligibility with Kilo Jiu-Jitsu.",
+    exceptionNote: "Confirm attire and the visitor fee with the organizer.",
   },
   "loop-boxing-day-2026": {
     title: "Open mat",
@@ -190,8 +211,7 @@ export const englishSeriesTranslations: Record<string, EventTranslation> = {
     title: "Open mat",
     priceNote: "Free of charge",
     accessDescription: "Open to all practitioners. Gi or no-gi.",
-    exceptionNote:
-      "No known exceptions. The autumn schedule ends on 23 December 2026.",
+    exceptionNote: "Saturday sessions checked through 20 February 2027.",
   },
   "mma-vantaa-sunday-open-mat": {
     title: "Open mat",
